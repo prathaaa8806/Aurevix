@@ -1,16 +1,17 @@
-<<<<<<< HEAD
-# Aurevix 
-=======
-# Aurevix
->>>>>>> origin/main
+# Aurevix 🌐
 ### AI-Powered Multimodal Gesture & Voice Control Interaction Platform
 
 [![Python Version](https://img.shields.io/badge/Python-3.9%2B-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
-[![GUI Framework](https://img.shields.io/badge/GUI-PyQt5-green.svg?logo=qt&logoColor=white)](https://riverbankcomputing.com/software/pyqt/)
+[![GUI Framework](https://img.shields.io/badge/GUI-PyQt5%20%7C%20PySide6-green.svg?logo=qt&logoColor=white)](https://riverbankcomputing.com/software/pyqt/)
 [![Computer Vision](https://img.shields.io/badge/Vision-MediaPipe%20%7C%20OpenCV-orange.svg?logo=opencv&logoColor=white)](https://developers.google.com/mediapipe)
 [![Cloud Backend](https://img.shields.io/badge/Cloud-Supabase%20PostgreSQL-3ECF8E.svg?logo=supabase&logoColor=white)](https://supabase.com/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000.svg?logo=vercel&logoColor=white)](https://aurevix-swart.vercel.app)
 [![UN SDG](https://img.shields.io/badge/UN%20SDG-SDG%2010%20(Reduced%20Inequalities)-E5243B.svg)](https://sdgs.un.org/goals/goal10)
 [![License](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
+
+<p align="center">
+  <img src="assets/aurevix_demo.gif" alt="Aurevix Multimodal Interaction Showcase" width="100%" />
+</p>
 
 ---
 
@@ -177,15 +178,9 @@ Developed as part of the Final Year Capstone Project (Academic Year 2025–2026)
 
 | Name | Roll No. | Enrollment ID | Role |
 | :--- | :---: | :---: | :--- |
-<<<<<<< HEAD
-| **Pratha More** | 64 | EU2256002 | Computer Vision, System Architecture & GUI |
-| [**Shirisha Vakiti**](https://github.com/Shirishaaa08) | 65 | EU2256001 | Cloud Database & OAuth Authentication |
-| **Fraser Boban** | 66 | EU2256003 | Speech Processing & OS Automation |
-=======
 | [**Pratha More**](https://github.com/Prathaaa8806) | 64 | EU2256002 | Computer Vision, System Architecture & GUI |
 | [**Shirisha Vakiti**](https://github.com/Shirishaaa08) | 65 | EU2256001 | Cloud Database & OAuth Authentication |
 | [**Fraser Boban**](https://github.com/fraserboban-creator) | 66 | EU2256003 | Speech Processing & OS Automation |
->>>>>>> origin/main
 
 ---
 
