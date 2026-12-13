@@ -1,5 +1,11 @@
 # Aurevix 🌐
 ### AI-Powered Multimodal Gesture & Voice Control Interaction Platform
+[![Starred on StarSwap](https://www.fenriryt.me/badge/prathaaa8806)](https://www.fenriryt.me/u/prathaaa8806?ref=badge)
+
+
+<div align="center">
+
+  <img src="assets/logo.png" alt="Aurevix" width="220"/>
 
 [![Python Version](https://img.shields.io/badge/Python-3.9%2B-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![GUI Framework](https://img.shields.io/badge/GUI-PyQt5%20%7C%20PySide6-green.svg?logo=qt&logoColor=white)](https://riverbankcomputing.com/software/pyqt/)
@@ -15,12 +21,12 @@
 
 ---
 
+## Project Initiated: December 26, 2025
 ##  Overview
 
 **Aurevix** is an enterprise-grade, accessibility-first multimodal desktop interaction platform that replaces physical computer input peripherals (mouse and keyboard) with contactless **computer vision hand tracking** and **natural voice intelligence**.
 
 Designed for high precision, real-time latency (<16ms, 60 FPS), and accessibility, Aurevix combines Google MediaPipe's 21 3D hand landmarks, speech recognition, and an ergonomic GUI with hybrid cloud-local data persistence via Supabase PostgreSQL and SQLite.
-
 > **Primary UN Sustainable Development Goal:**  
 > **SDG 10: Reduced Inequalities (Target 10.2)** — Providing assistive human-computer interaction for individuals with motor disabilities, arthritis, tremors, or physical limitations to ensure equal digital workspace accessibility.
 
@@ -28,12 +34,12 @@ Designed for high precision, real-time latency (<16ms, 60 FPS), and accessibilit
 
 ##  Key Features
 
-- ** 3D Optical Hand Tracking**: 21 3D coordinates tracked in real time using MediaPipe Hands pipeline.
-- ** O(1) Exponential Moving Average (EMA) Smoothing**: Circular ring buffer to eliminate high-frequency hand tremors and micro-jitters without input lag.
-- ** Nova Voice Assistant**: Natural speech control engine with multi-threaded listening and instant OS-level system triggers.
-- ** Hybrid Cloud Authentication**: Enterprise Google OAuth 2.0 PKCE loopback authentication + Supabase Cloud PostgreSQL with seamless offline SQLite caching.
-- ** Glassmorphic Desktop GUI**: Modern dark-mode interface built with PyQt5, featuring live gesture visualizers, customizable sensitivities, and calibration telemetry.
-- ** Native Windows Executable**: Zero-dependency standalone build packaged via PyInstaller with hardware-accelerated webcam and audio pipelines.
+- **3D Optical Hand Tracking**: 21 3D coordinates tracked in real time using MediaPipe Hands pipeline.
+- **O(1) Exponential Moving Average (EMA) Smoothing**: Circular ring buffer to eliminate high-frequency hand tremors and micro-jitters without input lag.
+- **Nova Voice Assistant**: Natural speech control engine with multi-threaded listening and instant OS-level system triggers.
+- **Hybrid Cloud Authentication**: Enterprise Google OAuth 2.0 PKCE loopback authentication + Supabase Cloud PostgreSQL with seamless offline SQLite caching.
+- **Glassmorphic Desktop GUI**: Modern dark-mode interface built with PyQt5, featuring live gesture visualizers, customizable sensitivities, and calibration telemetry.
+- **Native Windows Executable**: Zero-dependency standalone build packaged via PyInstaller with hardware-accelerated webcam and audio pipelines.
 
 ---
 
@@ -165,6 +171,7 @@ The platform utilizes a structured relational database with Row Level Security (
 - `device_telemetry`: Hardware and camera performance diagnostics.
 
 Execute `supabase_schema.sql` in the Supabase SQL Editor to initialize all tables and triggers automatically.
+
 
 ---
 
