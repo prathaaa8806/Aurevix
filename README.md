@@ -1,5 +1,7 @@
 # Aurevix
 ### AI-Powered Multimodal Gesture & Voice Control Interaction Platform
+[![Starred on StarSwap](https://www.fenriryt.me/badge/prathaaa8806)](https://www.fenriryt.me/u/prathaaa8806?ref=badge)
+
 
 <div align="center">
 
@@ -22,7 +24,6 @@
 **Aurevix** is an enterprise-grade, accessibility-first multimodal desktop interaction platform that replaces physical computer input peripherals (mouse and keyboard) with contactless **computer vision hand tracking** and **natural voice intelligence**.
 
 Designed for high precision, real-time latency (<16ms, 60 FPS), and accessibility, Aurevix combines Google MediaPipe's 21 3D hand landmarks, speech recognition, and an ergonomic GUI with hybrid cloud-local data persistence via Supabase PostgreSQL and SQLite.
-
 > **Primary UN Sustainable Development Goal:**  
 > **SDG 10: Reduced Inequalities (Target 10.2)** — Providing assistive human-computer interaction for individuals with motor disabilities, arthritis, tremors, or physical limitations to ensure equal digital workspace accessibility.
 
@@ -167,6 +168,7 @@ The platform utilizes a structured relational database with Row Level Security (
 - `device_telemetry`: Hardware and camera performance diagnostics.
 
 Execute `supabase_schema.sql` in the Supabase SQL Editor to initialize all tables and triggers automatically.
+
 
 ---
 
