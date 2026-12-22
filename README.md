@@ -120,7 +120,7 @@ Aurevix/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/prathamore8806/Aurevix.git
+git clone https://github.com/prathaaa8806/Aurevix.git
 cd Aurevix
 ```
 
