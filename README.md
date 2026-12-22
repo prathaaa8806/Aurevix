@@ -9,7 +9,7 @@
   <img src="assets/logo.png" alt="Aurevix" width="220"/>
 
 [![Python Version](https://img.shields.io/badge/Python-3.9%2B-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
-[![GUI Framework](https://img.shields.io/badge/GUI-PyQt5%20%7C%20PySide6-green.svg?logo=qt&logoColor=white)](https://riverbankcomputing.com/software/pyqt/)
+[![GUI Framework](https://img.shields.io/badge/GUI-PySide6-green.svg?logo=qt&logoColor=white)](https://doc.qt.io/qtforpython-6/)
 [![Computer Vision](https://img.shields.io/badge/Vision-MediaPipe%20%7C%20OpenCV-orange.svg?logo=opencv&logoColor=white)](https://developers.google.com/mediapipe)
 [![Cloud Backend](https://img.shields.io/badge/Cloud-Supabase%20PostgreSQL-3ECF8E.svg?logo=supabase&logoColor=white)](https://supabase.com/)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000.svg?logo=vercel&logoColor=white)](https://aurevix-swart.vercel.app)
